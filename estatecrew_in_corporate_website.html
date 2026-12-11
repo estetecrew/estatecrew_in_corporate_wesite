@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EstateCrew.in | Empowering Talent • Enabling Realty</title>
+  <meta name="description" content="EstateCrew.in - Your growth partner for people, performance, and long-term success. Talent Acquisition, Training & Development, and Real Estate & Business Strategy in Bhubaneswar." />
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0B1E36',
+              dark: '#071426',
+              light: '#132C4E'
+            },
+            obsidian: '#0A0D12',
+            gold: {
+              DEFAULT: '#D4AF37',
+              light: '#F3C64F',
+              dark: '#AA821E'
+            },
+            platinum: '#E5E4E2',
+            tealAccent: '#2A8C82'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Custom metallic text and subtle animations */
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F3C64F 0%, #D4AF37 50%, #AA821E 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .platinum-gradient-text {
+      background: linear-gradient(135deg, #FFFFFF 0%, #E5E4E2 55%, #A6A9AE 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gold-btn-gradient {
+      background: linear-gradient(135deg, #F3C64F 0%, #D4AF37 60%, #B88E24 100%);
+      transition: all 0.25s ease;
+    }
+
+    .gold-btn-gradient:hover {
+      background: linear-gradient(135deg, #FAD46B 0%, #E0BC44 60%, #C69A2B 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px -5px rgba(212, 175, 55, 0.38);
+    }
+
+    /* Animated growth chart path */
+    @keyframes drawLine {
+      from {
+        stroke-dashoffset: 420;
+      }
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+
+    .animate-growth-line {
+      stroke-dasharray: 420;
+      stroke-dashoffset: 420;
+      animation: drawLine 2s cubic-bezier(0.22, 1, 0.36, 1) forwards 0.3s;
+    }
+
+    /* Scroll reveal utility */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-gold selection:text-obsidian">
+
+  <!-- ==================== STICKY NAVIGATION ==================== -->
+  <header id="navbar" class="sticky top-0 z-50 bg-obsidian/95 backdrop-blur-md border-b border-white/10 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Custom EstateCrew.in Brand Logo SVG -->
+        <a href="#top" class="flex items-center gap-3 group focus:outline-none" aria-label="EstateCrew.in Home">
+          <!-- Emblem: Towers + Upward Arrow + Handshake -->
+          <svg class="w-11 h-12 shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 120 135" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="goldGradNav" x1="10" y1="5" x2="110" y2="130" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFF0A8"/>
+                <stop offset="35%" stop-color="#E6BF4A"/>
+                <stop offset="70%" stop-color="#C89B2B"/>
+                <stop offset="100%" stop-color="#8F6914"/>
+              </linearGradient>
+              <linearGradient id="goldDarkNav" x1="0" y1="0" x2="0" y2="120" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#D4AF37"/>
+                <stop offset="100%" stop-color="#7D5B10"/>
+              </linearGradient>
+            </defs>
+            <!-- Central Upward Arrow Tower -->
+            <path d="M60 8L82 30H71V76H49V30H38L60 8Z" fill="url(#goldGradNav)" stroke="#231802" stroke-width="1.5"/>
+            <!-- Left Real Estate Building -->
+            <path d="M22 44L44 33V76H22V44Z" fill="url(#goldGradNav)" stroke="#231802" stroke-width="1.5"/>
+            <rect x="27" y="47" width="4" height="22" fill="#0A0D12" opacity="0.65"/>
+            <rect x="35" y="42" width="4" height="27" fill="#0A0D12" opacity="0.65"/>
+            <!-- Right Real Estate Building -->
+            <path d="M76 36L98 46V76H76V36Z" fill="url(#goldGradNav)" stroke="#231802" stroke-width="1.5"/>
+            <rect x="81" y="44" width="4" height="25" fill="#0A0D12" opacity="0.65"/>
+            <rect x="89" y="49" width="4" height="20" fill="#0A0D12" opacity="0.65"/>
+            <!-- People / Talent Heads integrated in skyline -->
+            <circle cx="33" cy="70" r="5" fill="#F3C64F" stroke="#0A0D12" stroke-width="1.5"/>
+            <circle cx="87" cy="70" r="5" fill="#F3C64F" stroke="#0A0D12" stroke-width="1.5"/>
+            <!-- Handshake Base -->
+            <!-- Left Cuff & Arm -->
+            <path d="M16 74L34 83L28 99L14 91L16 74Z" fill="url(#goldGradNav)" stroke="#0A0D12" stroke-width="1.5"/>
+            <!-- Right Cuff & Arm -->
+            <path d="M104 74L86 83L92 99L106 91L104 74Z" fill="url(#goldGradNav)" stroke="#0A0D12" stroke-width="1.5"/>
+            <!-- Clasped Hands -->
+            <path d="M33 85C42 79 53 78 60 82C67 78 78 79 87 85L82 99L67 112C63 115 57 115 53 112L35 98L33 85Z" fill="url(#goldGradNav)" stroke="#0A0D12" stroke-width="1.8"/>
+            <!-- Interlocking Fingers Detail -->
+            <path d="M44 103L52 110M51 107L58 113M58 109L64 114M66 96L78 105M71 91L82 100" stroke="#0A0D12" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+
+          <!-- Typography Lockup -->
+          <div class="flex flex-col leading-none">
+            <div class="font-display font-extrabold text-2xl sm:text-[26px] tracking-tight flex items-baseline">
+              <span class="gold-gradient-text">Estate</span>
+              <span class="platinum-gradient-text">Crew</span>
+              <span class="platinum-gradient-text text-sm sm:text-base font-bold ml-0.5 -translate-y-2">.in</span>
+            </div>
+            <div class="mt-1 pt-1 border-t border-gold/50 text-[8.5px] sm:text-[9.5px] tracking-[0.18em] text-gold-light font-semibold uppercase">
+              EMPOWERING TALENT <span class="text-white/60 mx-0.5">|</span> ENABLING REALTY
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+          <a href="#approach" class="hover:text-gold-light transition-colors">Our Approach</a>
+          <a href="#services" data-tab-jump="talent" class="hover:text-gold-light transition-colors">Talent</a>
+          <a href="#services" data-tab-jump="training" class="hover:text-gold-light transition-colors">Training</a>
+          <a href="#services" data-tab-jump="strategy" class="hover:text-gold-light transition-colors">Strategy</a>
+          <a href="#contact" class="hover:text-gold-light transition-colors">Contact</a>
+        </nav>
+
+        <!-- Primary Header CTA -->
+        <div class="hidden md:flex items-center">
+          <a href="#contact" class="gold-btn-gradient text-obsidian font-display font-bold text-sm px-5 py-2.5 rounded-lg shadow-md">
+            Connect With Us
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" class="md:hidden p-2.5 rounded-lg text-slate-200 hover:bg-white/10 focus:outline-none" aria-label="Toggle Menu" aria-expanded="false">
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-obsidian border-b border-white/10 px-4 pt-2 pb-6 space-y-2">
+      <a href="#approach" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/5 hover:text-gold-light">Our Approach</a>
+      <a href="#services" data-tab-jump="talent" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/5 hover:text-gold-light">Talent Acquisition</a>
+      <a href="#services" data-tab-jump="training" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/5 hover:text-gold-light">Training &amp; Development</a>
+      <a href="#services" data-tab-jump="strategy" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/5 hover:text-gold-light">Strategy &amp; Realty Mandates</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/5 hover:text-gold-light">Contact</a>
+      <div class="pt-3">
+        <a href="#contact" class="mobile-nav-link block w-full text-center gold-btn-gradient text-obsidian font-display font-bold py-3 rounded-lg">
+          Connect With Us
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="top" class="relative overflow-hidden bg-gradient-to-br from-obsidian via-navy-dark to-navy text-white pt-16 pb-20 lg:pt-24 lg:pb-28">
+    <!-- Decorative Ambient Glows -->
+    <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-gold/10 blur-3xl"></div>
+    <div class="pointer-events-none absolute bottom-0 left-10 w-80 h-80 rounded-full bg-tealAccent/15 blur-3xl"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        
+        <!-- Left Content Column -->
+        <div class="lg:col-span-7 space-y-7">
+          <!-- Eyebrow Badge -->
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/5 border border-gold/30 text-gold-light text-xs sm:text-sm font-semibold tracking-[0.16em] uppercase">
+            <span class="w-2 h-2 rounded-full bg-gold-light animate-pulse"></span>
+            TALENT &bull; TRAINING &bull; CONSULTING
+          </div>
+
+          <!-- Hero Headline -->
+          <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.12]">
+            <span class="block text-white">SMARTER PEOPLE.</span>
+            <span class="block gold-gradient-text mt-1">BETTER BUSINESS.</span>
+          </h1>
+
+          <!-- Hero Subheadline -->
+          <p class="text-slate-300 text-lg sm:text-xl leading-relaxed max-w-2xl font-normal">
+            Your growth partner for people, performance and long-term success. People solutions and business strategy designed to create measurable impact.
+          </p>
+
+          <!-- Divider Rule -->
+          <div class="w-24 h-1 rounded-full bg-gradient-to-r from-gold-light to-tealAccent"></div>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href="#services" class="gold-btn-gradient text-obsidian font-display font-bold text-base px-8 py-4 rounded-xl text-center shadow-lg">
+              Explore Our Services
+            </a>
+            <a href="#contact" class="px-8 py-4 rounded-xl border border-white/25 hover:border-gold-light/70 bg-white/5 hover:bg-white/10 text-white font-display font-semibold text-base text-center transition-all">
+              Get In Touch
+            </a>
+          </div>
+
+          <!-- Key Trust Indicators -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 max-w-xl">
+            <div>
+              <p class="font-display font-bold text-xl sm:text-2xl text-gold-light">Talent</p>
+              <p class="text-xs sm:text-sm text-slate-400">Find. Hire. Grow.</p>
+            </div>
+            <div>
+              <p class="font-display font-bold text-xl sm:text-2xl text-tealAccent">Training</p>
+              <p class="text-xs sm:text-sm text-slate-400">Learn. Enhance. Excel.</p>
+            </div>
+            <div>
+              <p class="font-display font-bold text-xl sm:text-2xl text-white">Strategy</p>
+              <p class="text-xs sm:text-sm text-slate-400">Plan. Strategize. Grow.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Column: Brochure-Inspired Executive Growth Card -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-2xl bg-gradient-to-b from-navy-light/90 to-obsidian/95 border border-gold/25 p-6 sm:p-8 shadow-2xl">
+            <!-- Top Card Header -->
+            <div class="flex items-center justify-between border-b border-white/10 pb-5 mb-6">
+              <div>
+                <span class="text-xs font-semibold tracking-widest uppercase text-gold-light">EstateCrew.in</span>
+                <h2 class="font-display font-bold text-lg text-white mt-0.5">Measurable Business Impact</h2>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-tealAccent/20 border border-tealAccent/40 text-tealAccent text-xs font-semibold">
+                Realty &amp; Corporate
+              </span>
+            </div>
+
+            <!-- Animated Upward Bar & Trendline Graphic (Matching Brochure Cover) -->
+            <div class="relative bg-obsidian/60 rounded-xl p-5 border border-white/5">
+              <div class="flex items-center justify-between text-xs text-slate-400 mb-3">
+                <span>Performance &amp; Revenue Trajectory</span>
+                <span class="text-gold-light font-semibold">+100% Focused Execution</span>
+              </div>
+
+              <svg viewBox="0 0 360 200" class="w-full h-auto overflow-visible" role="img" aria-label="Upward business growth chart">
+                <defs>
+                  <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#2A8C82" stop-opacity="0.85"/>
+                    <stop offset="100%" stop-color="#0B1E36" stop-opacity="0.3"/>
+                  </linearGradient>
+                  <linearGradient id="barGradGold" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#F3C64F" stop-opacity="0.95"/>
+                    <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.25"/>
+                  </linearGradient>
+                </defs>
+
+                <!-- Subtle Horizontal Gridlines -->
+                <line x1="15" y1="170" x2="345" y2="170" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                <line x1="15" y1="130" x2="345" y2="130" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4" stroke-width="1"/>
+                <line x1="15" y1="90" x2="345" y2="90" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4" stroke-width="1"/>
+                <line x1="15" y1="50" x2="345" y2="50" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4" stroke-width="1"/>
+
+                <!-- Ascending Bars -->
+                <rect x="30" y="135" width="38" height="35" rx="6" fill="url(#barGrad)"/>
+                <rect x="92" y="112" width="38" height="58" rx="6" fill="url(#barGrad)"/>
+                <rect x="154" y="88" width="38" height="82" rx="6" fill="url(#barGrad)"/>
+                <rect x="216" y="60" width="38" height="110" rx="6" fill="url(#barGrad)"/>
+                <rect x="278" y="30" width="38" height="140" rx="6" fill="url(#barGradGold)"/>
+
+                <!-- Glowing Gold Upward Trendline -->
+                <path d="M 35 128 Q 115 102, 175 72 T 318 16" fill="none" stroke="#F3C64F" stroke-width="4" stroke-linecap="round" class="animate-growth-line"/>
+                <!-- Arrowhead -->
+                <polygon points="325,11 308,12 318,26" fill="#F3C64F"/>
+              </svg>
+            </div>
+
+            <!-- Card Footer Motto -->
+            <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-300">
+              <span class="font-semibold tracking-wider uppercase text-gold-light">Your Growth Partner</span>
+              <span class="text-slate-400">Your Success. Our Commitment.</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Bottom Banner Strip -->
+    <div class="mt-16 border-t border-gold/30 bg-obsidian/80 py-3.5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-center sm:justify-between gap-4 text-xs font-display font-bold tracking-[0.2em] text-gold-light uppercase">
+        <span>FIND THE RIGHT PEOPLE</span>
+        <span class="hidden sm:inline text-white/30">&bull;</span>
+        <span>BUILD PERFORMANCE</span>
+        <span class="hidden sm:inline text-white/30">&bull;</span>
+        <span>PLAN &bull; PERFORM &bull; GROW</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== OUR APPROACH SECTION ==================== -->
+  <section id="approach" class="py-20 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="max-w-3xl reveal">
+        <div class="inline-flex items-center gap-2 text-tealAccent font-display font-bold text-xs tracking-[0.2em] uppercase mb-3">
+          <span class="w-8 h-0.5 bg-tealAccent"></span>
+          OUR APPROACH
+        </div>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy tracking-tight">
+          Smarter people. Better business.
+        </h2>
+        <p class="mt-4 text-slate-600 text-lg leading-relaxed">
+          <strong class="text-navy font-semibold">EstateCrew</strong> helps organizations build stronger teams, sharpen performance and grow with confidence through practical people and business solutions.
+        </p>
+      </div>
+
+      <!-- 4 Core Pillars Grid -->
+      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Pillar 1: Talent Acquisition -->
+        <div class="reveal group rounded-2xl bg-slate-50 hover:bg-navy p-7 border border-slate-200/80 hover:border-gold/40 shadow-sm hover:shadow-xl transition-all duration-300">
+          <div class="w-12 h-12 rounded-full bg-tealAccent text-white font-display font-extrabold text-lg flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
+            T
+          </div>
+          <h3 class="mt-6 font-display font-bold text-xl text-navy group-hover:text-white transition-colors">
+            Talent Acquisition
+          </h3>
+          <p class="mt-2.5 text-slate-600 group-hover:text-slate-300 text-sm leading-relaxed transition-colors">
+            Find and hire the right people.
+          </p>
+          <div class="mt-6 pt-4 border-t border-slate-200/80 group-hover:border-white/10">
+            <a href="#services" data-tab-jump="talent" class="inline-flex items-center gap-1.5 text-xs font-display font-bold uppercase tracking-wider text-tealAccent group-hover:text-gold-light">
+              Explore Talent
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Pillar 2: Training & Development -->
+        <div class="reveal group rounded-2xl bg-slate-50 hover:bg-navy p-7 border border-slate-200/80 hover:border-gold/40 shadow-sm hover:shadow-xl transition-all duration-300">
+          <div class="w-12 h-12 rounded-full bg-tealAccent text-white font-display font-extrabold text-lg flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
+            D
+          </div>
+          <h3 class="mt-6 font-display font-bold text-xl text-navy group-hover:text-white transition-colors">
+            Training &amp; Development
+          </h3>
+          <p class="mt-2.5 text-slate-600 group-hover:text-slate-300 text-sm leading-relaxed transition-colors">
+            Build skills that drive results.
+          </p>
+          <div class="mt-6 pt-4 border-t border-slate-200/80 group-hover:border-white/10">
+            <a href="#services" data-tab-jump="training" class="inline-flex items-center gap-1.5 text-xs font-display font-bold uppercase tracking-wider text-tealAccent group-hover:text-gold-light">
+              Explore Training
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Pillar 3: Strategic Advisory -->
+        <div class="reveal group rounded-2xl bg-slate-50 hover:bg-navy p-7 border border-slate-200/80 hover:border-gold/40 shadow-sm hover:shadow-xl transition-all duration-300">
+          <div class="w-12 h-12 rounded-full bg-gold text-obsidian font-display font-extrabold text-lg flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
+            S
+          </div>
+          <h3 class="mt-6 font-display font-bold text-xl text-navy group-hover:text-white transition-colors">
+            Strategic Advisory
+          </h3>
+          <p class="mt-2.5 text-slate-600 group-hover:text-slate-300 text-sm leading-relaxed transition-colors">
+            Turn insight into action.
+          </p>
+          <div class="mt-6 pt-4 border-t border-slate-200/80 group-hover:border-white/10">
+            <a href="#services" data-tab-jump="strategy" class="inline-flex items-center gap-1.5 text-xs font-display font-bold uppercase tracking-wider text-gold-dark group-hover:text-gold-light">
+              Explore Advisory
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Pillar 4: Business Growth -->
+        <div class="reveal group rounded-2xl bg-slate-50 hover:bg-navy p-7 border border-slate-200/80 hover:border-gold/40 shadow-sm hover:shadow-xl transition-all duration-300">
+          <div class="w-12 h-12 rounded-full bg-gold text-obsidian font-display font-extrabold text-lg flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
+            G
+          </div>
+          <h3 class="mt-6 font-display font-bold text-xl text-navy group-hover:text-white transition-colors">
+            Business Growth
+          </h3>
+          <p class="mt-2.5 text-slate-600 group-hover:text-slate-300 text-sm leading-relaxed transition-colors">
+            Create opportunities to scale.
+          </p>
+          <div class="mt-6 pt-4 border-t border-slate-200/80 group-hover:border-white/10">
+            <a href="#services" data-tab-jump="strategy" class="inline-flex items-center gap-1.5 text-xs font-display font-bold uppercase tracking-wider text-gold-dark group-hover:text-gold-light">
+              Explore Growth
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CORE SERVICES / PILLARS SECTION ==================== -->
+  <section id="services" class="py-20 lg:py-24 bg-slate-50 border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Heading & Interactive Filter Tabs -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
+        <div>
+          <div class="inline-flex items-center gap-2 text-gold-dark font-display font-bold text-xs tracking-[0.2em] uppercase mb-3">
+            <span class="w-8 h-0.5 bg-gold"></span>
+            WHAT WE DO
+          </div>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy tracking-tight">
+            Talent. Training. Strategy.
+          </h2>
+          <p class="mt-3 text-slate-600 max-w-2xl">
+            Comprehensive workforce solutions and specialized real-estate &amp; commercial advisory engineered to scale your organization.
+          </p>
+        </div>
+
+        <!-- Interactive Filter Pills -->
+        <div class="inline-flex flex-wrap gap-2 bg-white p-1.5 rounded-xl border border-slate-200 shadow-sm self-start lg:self-auto" role="tablist" aria-label="Service Categories">
+          <button type="button" data-filter="all" class="service-tab active px-4 py-2 rounded-lg text-xs sm:text-sm font-display font-bold bg-navy text-white transition-all">
+            All Pillars
+          </button>
+          <button type="button" data-filter="talent" class="service-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-display font-bold text-slate-600 hover:text-navy transition-all">
+            Talent
+          </button>
+          <button type="button" data-filter="training" class="service-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-display font-bold text-slate-600 hover:text-navy transition-all">
+            Training
+          </button>
+          <button type="button" data-filter="strategy" class="service-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-display font-bold text-slate-600 hover:text-navy transition-all">
+            Strategy
+          </button>
+        </div>
+      </div>
+
+      <!-- 3-Column Executive Cards -->
+      <div id="services-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+        
+        <!-- CARD 1: TALENT -->
+        <article data-category="talent" class="service-card reveal flex flex-col justify-between rounded-2xl bg-white border border-slate-200/90 shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden">
+          <div class="p-7 sm:p-8">
+            <!-- Top Accent Bar -->
+            <div class="w-14 h-1.5 rounded-full bg-tealAccent mb-5"></div>
+            <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-navy tracking-tight">
+              TALENT
+            </h3>
+            <p class="mt-1 font-display font-bold text-base text-tealAccent">
+              Acquisition &amp; Recruitment
+            </p>
+            <p class="mt-3 text-slate-600 text-sm leading-relaxed">
+              <strong class="text-navy">Find. Hire. Grow.</strong> We help you attract, select and retain the people your business needs to succeed.
+            </p>
+
+            <!-- Numbered List 01 - 05 -->
+            <ul class="mt-7 space-y-4">
+              <li class="flex items-center gap-3.5">
+                <span class="w-8 h-8 shrink-0 rounded-full bg-navy text-white font-display font-bold text-xs flex items-center justify-center">01</span>
+                <span class="text-sm font-semibold text-slate-800">Executive search &amp; leadership hiring</span>
+              </li>
+              <li class="flex items-center gap-3.5">
+                <span class="w-8 h-8 shrink-0 rounded-full bg-navy text-white font-display font-bold text-xs flex items-center justify-center">02</span>
+                <span class="text-sm font-semibold text-slate-800">Specialist and core team recruitment</span>
+              </li>
+              <li class="flex items-center gap-3.5">
+                <span class="w-8 h-8 shrink-0 rounded-full bg-navy text-white font-display font-bold text-xs flex items-center justify-center">03</span>
+                <span class="text-sm font-semibold text-slate-800">Campus hiring &amp; fresh talent</span>
+              </li>
+              <li class="flex items-center gap-3.5">
+                <span class="w-8 h-8 shrink-0 rounded-full bg-navy text-white font-display font-bold text-xs flex items-center justify-center">04</span>
+                <span class="text-sm font-semibold text-slate-800">Employer branding &amp; talent consulting</span>
+              </li>
+              <li class="flex items-center gap-3.5">
+                <span class="w-8 h-8 shrink-0 rounded-full bg-navy text-white font-display font-bold text-xs flex items-center justify-center">05</span>
+                <span class="text-sm font-semibold text-slate-800">Recruitment support aligned to your goals</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Footer Callout Box -->
+          <div class="p-6 bg-slate-100/90 border-t border-slate-200/80">
+            <p class="font-display font-extrabold text-xs tracking-wider uppercase text-tealAccent">
+              BUILD THE RIGHT TEAM
+            </p>
+            <p class="mt-1 text-xs text-slate-600">
+              Better hiring decisions. Stronger teams. Sustainable growth.
+            </p>
+          </div>
+        </article>
+
+        <!-- CARD 2: TRAINING -->
+        <article data-category="training" class="service-card reveal flex flex-col justify-between rounded-2xl bg-white border border-slate-200/90 shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden">
+          <div class="p-7 sm:p-8">
+            <!-- Top Accent Bar -->
+            <div class="w-14 h-1.5 rounded-full bg-gold mb-5"></div>
+            <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-navy tracking-tight">
+              TRAINING
+            </h3>
+            <p class="mt-1 font-display font-bold text-base text-gold-dark">
+              Learning &amp; Development
+            </p>
+            <p class="mt-3 text-slate-600 text-sm leading-relaxed">
+              <strong class="text-navy">Learn. Enhance. Excel.</strong> Practical, industry-relevant programs that strengthen skills, confidence and workplace performance.
+            </p>
+
+            <!-- Numbered List 01 - 05 -->
+            <ul class="mt-7 space-y-4">
+              <li class="flex items-center gap-3.5">
+                <span class="w-8 h-8 shrink-0 rounded-full bg-gold text-obsidian font-display font-bold text-xs flex items-center justify-center">01</span>
+                <span class="text-sm font-semibold text-slate-800">Sales training &amp; conversion techniques</span>
+              </li>
+              <li class="flex items-center gap-3.5">
+                <span class="w-8 h-8 shrink-0 rounded-full bg-gold text-obsidian font-display font-bold text-xs flex items-center justify-center">02</span>
+                <span class="text-sm font-semibold text-slate-800">Communication &amp; negotiation skills</span>
+              </li>
+              <li class="flex items-center gap-3.5">
+                <span class="w-8 h-8 shrink-0 rounded-full bg-gold text-obsidian font-display font-bold text-xs flex items-center justify-center">03</span>
+                <span class="text-sm font-semibold text-slate-800">Leadership &amp; team management</span>
+              </li>
+              <li class="flex items-center gap-3.5">
+                <span class="w-8 h-8 shrink-0 rounded-full bg-gold text-obsidian font-display font-bold text-xs flex items-center justify-center">04</span>
+                <span class="text-sm font-semibold text-slate-800">Personality development &amp; soft skills</span>
+              </li>
+              <li class="flex items-center gap-3.5">
+                <span class="w-8 h-8 shrink-0 rounded-full bg-gold text-obsidian font-display font-bold text-xs flex items-center justify-center">05</span>
+                <span class="text-sm font-semibold text-slate-800">Customer service &amp; professional effectiveness</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Footer Callout Box -->
+          <div class="p-6 bg-slate-100/90 border-t border-slate-200/80">
+            <p class="font-display font-extrabold text-xs tracking-wider uppercase text-gold-dark">
+              INVEST IN PEOPLE
+            </p>
+            <p class="mt-1 text-xs text-slate-600">
+              Practical learning. Confident teams. Measurable results.
+            </p>
+          </div>
+        </article>
+
+        <!-- CARD 3: STRATEGY -->
+        <article data-category="strategy" class="service-card reveal flex flex-col justify-between rounded-2xl bg-white border border-slate-200/90 shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden">
+          <div class="p-7 sm:p-8">
+            <!-- Top Accent Bar -->
+            <div class="w-14 h-1.5 rounded-full bg-tealAccent mb-5"></div>
+            <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-navy tracking-tight">
+              STRATEGY
+            </h3>
+            <p class="mt-1 font-display font-bold text-base text-tealAccent">
+              Advisory &amp; Business Growth
+            </p>
+            <p class="mt-3 text-slate-600 text-sm leading-relaxed">
+              <strong class="text-navy">Plan. Strategize. Grow.</strong> We help businesses turn insight into focused action and sustainable growth.
+            </p>
+
+            <!-- Bullet List -->
+            <ul class="mt-7 space-y-4">
+              <li class="flex items-start gap-3">
+                <span class="mt-1.5 w-2.5 h-2.5 shrink-0 rounded-full bg-gold"></span>
+                <span class="text-sm font-semibold text-slate-800">Business &amp; sales strategy</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-1.5 w-2.5 h-2.5 shrink-0 rounded-full bg-gold"></span>
+                <span class="text-sm font-semibold text-slate-800">Market research &amp; customer insights</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-1.5 w-2.5 h-2.5 shrink-0 rounded-full bg-tealAccent"></span>
+                <span class="text-sm font-bold text-navy">Real-estate project sales mandates</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-1.5 w-2.5 h-2.5 shrink-0 rounded-full bg-gold"></span>
+                <span class="text-sm font-semibold text-slate-800">Sales process &amp; performance improvement</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-1.5 w-2.5 h-2.5 shrink-0 rounded-full bg-gold"></span>
+                <span class="text-sm font-semibold text-slate-800">Growth, expansion &amp; market entry advisory</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Footer Callout Box -->
+          <div class="p-6 bg-slate-100/90 border-t border-slate-200/80">
+            <p class="font-display font-extrabold text-xs tracking-wider uppercase text-tealAccent">
+              RIGHT STRATEGY. BIGGER OPPORTUNITIES.
+            </p>
+            <p class="mt-1 text-xs text-slate-600">
+              Clear direction to help your business move forward.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== GET IN TOUCH & CONSULTATION FORM ==================== -->
+  <section id="contact" class="py-20 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Left Column: Direct Contact Details (From Brochure) -->
+        <div class="lg:col-span-5 space-y-8 reveal">
+          <div>
+            <div class="inline-flex items-center gap-2 text-gold-dark font-display font-bold text-xs tracking-[0.2em] uppercase mb-3">
+              <span class="w-8 h-0.5 bg-gold"></span>
+              GET IN TOUCH
+            </div>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy tracking-tight">
+              Let&rsquo;s build something great together.
+            </h2>
+            <p class="mt-3 text-slate-600 text-base leading-relaxed">
+              Connect with <strong class="text-navy">EstateCrew.in</strong> to discuss your hiring mandates, corporate training requirements, or real-estate project sales strategy.
+            </p>
+          </div>
+
+          <!-- Contact Badges Stack -->
+          <div class="space-y-5">
+            
+            <!-- Contact Person -->
+            <div class="flex items-center gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+              <div class="w-11 h-11 shrink-0 rounded-full bg-navy text-white font-display font-bold text-sm flex items-center justify-center">
+                N
+              </div>
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Name</p>
+                <p class="font-display font-bold text-base text-navy">Sushant Samal</p>
+              </div>
+            </div>
+
+            <!-- Phone / WhatsApp -->
+            <div class="flex items-center justify-between gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+              <div class="flex items-center gap-4">
+                <div class="w-11 h-11 shrink-0 rounded-full bg-gold text-obsidian font-display font-bold text-sm flex items-center justify-center">
+                  C
+                </div>
+                <div>
+                  <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Call / WhatsApp</p>
+                  <a href="tel:+917978330611" class="font-display font-bold text-base text-navy hover:text-gold-dark transition-colors">
+                    +91 7978330611
+                  </a>
+                </div>
+              </div>
+              <a href="https://wa.me/917978330611?text=Hello%20EstateCrew.in%2C%20I%20would%20like%20to%20connect%20regarding%20your%20services." target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-tealAccent/10 hover:bg-tealAccent text-tealAccent hover:text-white text-xs font-display font-bold transition-colors">
+                WhatsApp
+              </a>
+            </div>
+
+            <!-- Email -->
+            <div class="flex items-center gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+              <div class="w-11 h-11 shrink-0 rounded-full bg-gold text-obsidian font-display font-bold text-sm flex items-center justify-center">
+                M
+              </div>
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Mail</p>
+                <a href="mailto:info@estatecrew.in" class="font-display font-bold text-base text-navy hover:text-gold-dark transition-colors">
+                  info@estatecrew.in
+                </a>
+              </div>
+            </div>
+
+            <!-- City -->
+            <div class="flex items-center gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+              <div class="w-11 h-11 shrink-0 rounded-full bg-navy text-white font-display font-bold text-sm flex items-center justify-center">
+                C
+              </div>
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">City</p>
+                <p class="font-display font-bold text-base text-navy">Bhubaneswar, Odisha</p>
+              </div>
+            </div>
+
+            <!-- Web -->
+            <div class="flex items-center gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+              <div class="w-11 h-11 shrink-0 rounded-full bg-navy text-white font-display font-bold text-sm flex items-center justify-center">
+                W
+              </div>
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Web</p>
+                <a href="https://www.estatecrew.in" class="font-display font-bold text-base text-navy hover:text-gold-dark transition-colors">
+                  www.estatecrew.in
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Consultation Form -->
+        <div class="lg:col-span-7 reveal">
+          <div class="rounded-2xl bg-navy text-white p-7 sm:p-10 shadow-2xl border border-gold/25">
+            <div class="border-b border-white/10 pb-5 mb-7">
+              <span class="text-xs font-bold tracking-[0.2em] uppercase text-gold-light">Start A Conversation</span>
+              <h3 class="font-display font-bold text-2xl text-white mt-1">Request a Strategic Consultation</h3>
+              <p class="text-slate-300 text-sm mt-1">Fill out your requirements below and our advisory desk will respond promptly.</p>
+            </div>
+
+            <form id="consultation-form" class="space-y-5" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="fullName" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Full Name *</label>
+                  <input type="text" id="fullName" name="fullName" required placeholder="Enter your name"
+                    class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-400 focus:outline-none focus:border-gold-light focus:ring-1 focus:ring-gold-light transition-all" />
+                </div>
+
+                <div>
+                  <label for="phone" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Phone Number *</label>
+                  <input type="tel" id="phone" name="phone" required placeholder="+91 XXXXX XXXXX"
+                    class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-400 focus:outline-none focus:border-gold-light focus:ring-1 focus:ring-gold-light transition-all" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Email Address *</label>
+                  <input type="email" id="email" name="email" required placeholder="you@company.com"
+                    class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-400 focus:outline-none focus:border-gold-light focus:ring-1 focus:ring-gold-light transition-all" />
+                </div>
+
+                <div>
+                  <label for="service" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Service Interest *</label>
+                  <select id="service" name="service"
+                    class="w-full px-4 py-3 rounded-xl bg-navy-dark border border-white/15 text-white focus:outline-none focus:border-gold-light focus:ring-1 focus:ring-gold-light transition-all">
+                    <option value="Talent Acquisition & Recruitment">Talent Acquisition &amp; Recruitment</option>
+                    <option value="Training & Development">Training &amp; Development</option>
+                    <option value="Strategy & Real-Estate Sales Mandates">Strategy &amp; Real-Estate Sales Mandates</option>
+                    <option value="End-to-End Growth Partnership">End-to-End Growth Partnership</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">How Can We Help You?</label>
+                <textarea id="message" name="message" rows="4" placeholder="Tell us about your team goals, training needs, or real-estate project mandate..."
+                  class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-400 focus:outline-none focus:border-gold-light focus:ring-1 focus:ring-gold-light transition-all"></textarea>
+              </div>
+
+              <!-- Error Message Box -->
+              <div id="form-error" class="hidden p-3.5 rounded-xl bg-red-500/15 border border-red-400/40 text-red-200 text-sm">
+                Please fill in your name, phone number, and valid email address.
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="w-full gold-btn-gradient text-obsidian font-display font-extrabold text-base py-4 rounded-xl shadow-lg cursor-pointer">
+                Submit Inquiry to EstateCrew.in
+              </button>
+            </form>
+
+            <!-- Confirmation Message Box (Replaces form on submit) -->
+            <div id="form-success" class="hidden text-center py-8 space-y-4">
+              <div class="w-16 h-16 mx-auto rounded-full bg-tealAccent/20 border border-tealAccent text-tealAccent flex items-center justify-center">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
+                </svg>
+              </div>
+              <h4 class="font-display font-bold text-2xl text-white">Thank You for Reaching Out!</h4>
+              <p id="success-summary" class="text-slate-300 text-sm max-w-md mx-auto leading-relaxed">
+                Your inquiry has been registered with EstateCrew.in. Sushant Samal and our consulting team will get back to you shortly.
+              </p>
+              <div class="pt-3 flex flex-wrap justify-center gap-3">
+                <a id="whatsapp-direct-btn" href="https://wa.me/917978330611" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-tealAccent text-white font-display font-bold text-sm hover:opacity-90 transition-opacity">
+                  Send Directly via WhatsApp
+                </a>
+                <button type="button" id="reset-form-btn" class="px-5 py-2.5 rounded-xl bg-white/10 text-white font-display font-semibold text-sm hover:bg-white/20 transition-colors">
+                  Send Another Message
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-obsidian text-slate-300 border-t border-gold/30">
+    <!-- Top Commitment Ribbon -->
+    <div class="bg-navy-dark border-b border-white/10 py-4">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+        <span class="font-display font-bold text-xs tracking-[0.2em] uppercase text-gold-light">
+          YOUR GROWTH PARTNER &bull; YOUR SUCCESS. OUR COMMITMENT.
+        </span>
+        <span class="text-xs text-slate-400">
+          Talent &bull; Training &bull; Consulting
+        </span>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+        
+        <!-- Brand Column -->
+        <div class="md:col-span-5 space-y-5">
+          <!-- Custom EstateCrew.in Brand Logo SVG -->
+          <a href="#top" class="inline-flex items-center gap-3 group" aria-label="EstateCrew.in Home">
+            <svg class="w-11 h-12 shrink-0" viewBox="0 0 120 135" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="goldGradFoot" x1="10" y1="5" x2="110" y2="130" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FFF0A8"/>
+                  <stop offset="35%" stop-color="#E6BF4A"/>
+                  <stop offset="70%" stop-color="#C89B2B"/>
+                  <stop offset="100%" stop-color="#8F6914"/>
+                </linearGradient>
+              </defs>
+              <path d="M60 8L82 30H71V76H49V30H38L60 8Z" fill="url(#goldGradFoot)" stroke="#231802" stroke-width="1.5"/>
+              <path d="M22 44L44 33V76H22V44Z" fill="url(#goldGradFoot)" stroke="#231802" stroke-width="1.5"/>
+              <rect x="27" y="47" width="4" height="22" fill="#0A0D12" opacity="0.65"/>
+              <rect x="35" y="42" width="4" height="27" fill="#0A0D12" opacity="0.65"/>
+              <path d="M76 36L98 46V76H76V36Z" fill="url(#goldGradFoot)" stroke="#231802" stroke-width="1.5"/>
+              <rect x="81" y="44" width="4" height="25" fill="#0A0D12" opacity="0.65"/>
+              <rect x="89" y="49" width="4" height="20" fill="#0A0D12" opacity="0.65"/>
+              <circle cx="33" cy="70" r="5" fill="#F3C64F" stroke="#0A0D12" stroke-width="1.5"/>
+              <circle cx="87" cy="70" r="5" fill="#F3C64F" stroke="#0A0D12" stroke-width="1.5"/>
+              <path d="M16 74L34 83L28 99L14 91L16 74Z" fill="url(#goldGradFoot)" stroke="#0A0D12" stroke-width="1.5"/>
+              <path d="M104 74L86 83L92 99L106 91L104 74Z" fill="url(#goldGradFoot)" stroke="#0A0D12" stroke-width="1.5"/>
+              <path d="M33 85C42 79 53 78 60 82C67 78 78 79 87 85L82 99L67 112C63 115 57 115 53 112L35 98L33 85Z" fill="url(#goldGradFoot)" stroke="#0A0D12" stroke-width="1.8"/>
+              <path d="M44 103L52 110M51 107L58 113M58 109L64 114M66 96L78 105M71 91L82 100" stroke="#0A0D12" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+
+            <div class="flex flex-col leading-none">
+              <div class="font-display font-extrabold text-2xl tracking-tight flex items-baseline">
+                <span class="gold-gradient-text">Estate</span>
+                <span class="platinum-gradient-text">Crew</span>
+                <span class="platinum-gradient-text text-sm font-bold ml-0.5 -translate-y-2">.in</span>
+              </div>
+              <div class="mt-1 pt-1 border-t border-gold/50 text-[9px] tracking-[0.18em] text-gold-light font-semibold uppercase">
+                EMPOWERING TALENT <span class="text-white/60 mx-0.5">|</span> ENABLING REALTY
+              </div>
+            </div>
+          </a>
+
+          <p class="text-sm text-slate-400 leading-relaxed max-w-sm">
+            Smarter people. Better business. Empowering organizations and real-estate enterprises with high-impact talent acquisition, practical skill training, and strategic growth advisory.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="md:col-span-3 space-y-3">
+          <h4 class="font-display font-bold text-sm uppercase tracking-wider text-white">Navigation</h4>
+          <ul class="space-y-2.5 text-sm text-slate-400">
+            <li><a href="#top" class="hover:text-gold-light transition-colors">Home</a></li>
+            <li><a href="#approach" class="hover:text-gold-light transition-colors">Our Approach</a></li>
+            <li><a href="#services" data-tab-jump="talent" class="hover:text-gold-light transition-colors">Talent Acquisition</a></li>
+            <li><a href="#services" data-tab-jump="training" class="hover:text-gold-light transition-colors">Training &amp; Development</a></li>
+            <li><a href="#services" data-tab-jump="strategy" class="hover:text-gold-light transition-colors">Strategy &amp; Realty Mandates</a></li>
+          </ul>
+        </div>
+
+        <!-- Direct Contact Summary -->
+        <div class="md:col-span-4 space-y-3">
+          <h4 class="font-display font-bold text-sm uppercase tracking-wider text-white">Contact Desk</h4>
+          <ul class="space-y-2.5 text-sm text-slate-400">
+            <li><strong class="text-slate-200">Lead Consultant:</strong> Sushant Samal</li>
+            <li><strong class="text-slate-200">Phone:</strong> <a href="tel:+917978330611" class="hover:text-gold-light transition-colors">+91 7978330611</a></li>
+            <li><strong class="text-slate-200">Email:</strong> <a href="mailto:info@estatecrew.in" class="hover:text-gold-light transition-colors">info@estatecrew.in</a></li>
+            <li><strong class="text-slate-200">Location:</strong> Bhubaneswar, Odisha</li>
+            <li><strong class="text-slate-200">Domain:</strong> <a href="https://www.estatecrew.in" class="text-gold-light hover:underline">www.estatecrew.in</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>&copy; <span id="current-year">2026</span> EstateCrew.in. All rights reserved.</p>
+        <p class="text-slate-400">EMPOWERING TALENT <span class="text-gold mx-1">|</span> ENABLING REALTY</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Set current year in footer
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // 1. Mobile Navigation Toggle
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      function toggleMobileMenu(forceClose = false) {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        if (forceClose || !isHidden) {
+          mobileMenu.classList.add('hidden');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        } else {
+          mobileMenu.classList.remove('hidden');
+          iconOpen.classList.add('hidden');
+          iconClose.classList.remove('hidden');
+          menuBtn.setAttribute('aria-expanded', 'true');
+        }
+      }
+
+      menuBtn.addEventListener('click', () => toggleMobileMenu());
+
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => toggleMobileMenu(true));
+      });
+
+      // 2. Interactive Service Filter Tabs
+      const tabButtons = document.querySelectorAll('.service-tab');
+      const serviceCards = document.querySelectorAll('.service-card');
+      const servicesGrid = document.getElementById('services-grid');
+
+      function filterServices(category) {
+        tabButtons.forEach(btn => {
+          const isMatch = btn.getAttribute('data-filter') === category;
+          if (isMatch) {
+            btn.classList.add('bg-navy', 'text-white');
+            btn.classList.remove('text-slate-600');
+          } else {
+            btn.classList.remove('bg-navy', 'text-white');
+            btn.classList.add('text-slate-600');
+          }
+        });
+
+        if (category === 'all') {
+          servicesGrid.classList.remove('lg:grid-cols-1', 'max-w-2xl', 'mx-auto');
+          servicesGrid.classList.add('lg:grid-cols-3');
+        } else {
+          servicesGrid.classList.remove('lg:grid-cols-3');
+          servicesGrid.classList.add('lg:grid-cols-1', 'max-w-2xl', 'mx-auto');
+        }
+
+        serviceCards.forEach(card => {
+          if (category === 'all' || card.getAttribute('data-category') === category) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      }
+
+      tabButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterServices(btn.getAttribute('data-filter'));
+        });
+      });
+
+      // Allow nav links to pre-select a specific pillar when jumping to #services
+      document.querySelectorAll('[data-tab-jump]').forEach(link => {
+        link.addEventListener('click', () => {
+          const targetTab = link.getAttribute('data-tab-jump');
+          if (targetTab) filterServices(targetTab);
+        });
+      });
+
+      // 3. Consultation Form Handling
+      const form = document.getElementById('consultation-form');
+      const formError = document.getElementById('form-error');
+      const formSuccess = document.getElementById('form-success');
+      const successSummary = document.getElementById('success-summary');
+      const whatsappDirectBtn = document.getElementById('whatsapp-direct-btn');
+      const resetFormBtn = document.getElementById('reset-form-btn');
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const fullName = document.getElementById('fullName').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const service = document.getElementById('service').value;
+        const message = document.getElementById('message').value.trim();
+
+        const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+        if (!fullName || !phone || !emailValid) {
+          formError.classList.remove('hidden');
+          return;
+        }
+
+        formError.classList.add('hidden');
+
+        // Prepare instant WhatsApp handoff link with user's details
+        const waText = encodeURIComponent(
+          `Hello EstateCrew.in,\nName: ${fullName}\nPhone: ${phone}\nEmail: ${email}\nInterest: ${service}\nDetails: ${message || 'Looking to connect.'}`
+        );
+        whatsappDirectBtn.href = `https://wa.me/917978330611?text=${waText}`;
+
+        successSummary.textContent = `Thank you, ${fullName}. Your inquiry regarding "${service}" is ready. Sushant Samal and the EstateCrew.in team will reach out to you at ${phone} or ${email}.`;
+
+        form.classList.add('hidden');
+        formSuccess.classList.remove('hidden');
+      });
+
+      resetFormBtn.addEventListener('click', () => {
+        form.reset();
+        formSuccess.classList.add('hidden');
+        form.classList.remove('hidden');
+      });
+
+      // 4. Subtle Scroll Reveal Animations
+      const revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        revealEls.forEach(el => observer.observe(el));
+      } else {
+        revealEls.forEach(el => el.classList.add('visible'));
+      }
+    });
+  </script>
+</body>
+</html>
